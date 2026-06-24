@@ -1,13 +1,3 @@
-"""
-Student Academic Performance Prediction - Google Colab Version
-MSc Data Science - Advanced Computing Project (COM7014)
-
-This notebook implements machine learning algorithms for predicting student 
-academic performance. It's designed to run directly in Google Colab.
-
-Simply run each cell in order!
-"""
-
 # ============================================================================
 # CELL 1: Install Required Libraries
 # ============================================================================
@@ -393,4 +383,4 @@ def plot_feature_importance(feature_importance, top_n=8):
 # Call this function
 # plot_feature_importance(feature_importance, top_n=8)
 
-print("\n✓ Colab notebook complete and ready to use!")
+
