@@ -1,7 +1,7 @@
 # Student Academic Performance Prediction using Machine Learning
 
 **MSc Data Science - Advanced Computing Project (COM7014)**  
-**Author:** Himanshi Bawa  
+**Author:** Himanshi   
 **Project:** Machine Learning Algorithms for Predictive Modeling of Student Academic Performance
 
 ---
